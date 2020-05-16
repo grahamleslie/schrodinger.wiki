@@ -1,1 +1,3 @@
-Welcome to the schrodinger wiki!
+Welcome to the **Schrodinger** wiki.
+
+See the sidebar for documentation topics.
