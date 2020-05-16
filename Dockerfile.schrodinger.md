@@ -2,6 +2,7 @@ The `Dockerfile.schrodinger` is an ordinary `Dockerfile` with `schrodinger` appe
 
 This example `Dockerfile.schrodinger` will test and build a static website with node, then upload it to an S3 bucket.  Note that **Secrets** would need to be injected for the AWS CLI image.
 
+```dockerfile
 FROM node:10
 RUN mkdir /app
 WORKDIR /app
@@ -14,3 +15,4 @@ FROM amazon/aws-cli:latest
 WORKDIR /app
 COPY --from=0 /app .
 CMD aws s3 cp /app/ s3://bucket/ --recursive
+```
